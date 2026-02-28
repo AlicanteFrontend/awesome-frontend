@@ -61,6 +61,7 @@
 ## Challenges
 
 - [30 days js challenge, by @Wesbos](https://javascript30.com/)
+- [FrontendAtlas](https://frontendatlas.com/coding) — Real-world frontend coding challenges + frontend system design practice.
 
 ## Blogs
 
