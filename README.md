@@ -11,7 +11,7 @@
 - [Frontend directory](https://frontend.directory): Find top quality content in the frontend web development field.
 
 ### TypeScript
-- [The Concise TypeScript Book](https://gibbok.github.io/typescript-book/it-it/): Un libro TypeScript gratuito e open source, dai fondamenti ai concetti avanzati.
+- [The Concise TypeScript Book](https://gibbok.github.io/typescript-book/): A free and open-source TypeScript book, covering everything from fundamentals to advanced concepts.
 
 ### Architecture & Design Patterns
 
