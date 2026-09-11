@@ -10,6 +10,9 @@
 - [Useful Docs and Guides for Frontend devs](https://medium.com/web-development-zone/useful-docs-and-guides-for-front-end-developers-6a13fc395783#.y4gf4yfsb)
 - [Frontend directory](https://frontend.directory): Find top quality content in the frontend web development field.
 
+### TypeScript
+- [The Concise TypeScript Book](https://gibbok.github.io/typescript-book/it-it/): Un libro TypeScript gratuito e open source, dai fondamenti ai concetti avanzati.
+
 ### Architecture & Design Patterns
 
 - [(Video) Scalable Application Architecture, by Minko Gechev](https://www.youtube.com/watch?v=gtOPAj9_FSM)
@@ -193,4 +196,3 @@
 - Open PR with your links
 - Try to keep them organized and categorized
 - Use h2 for categories (ex: frameworks) and h3 for subcategories (ex: react, angular...)
-
