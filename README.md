@@ -171,6 +171,8 @@
 - [AntiModerate](https://github.com/whackashoe/antimoderate): The progressive image loading library for great good!
 - [Image Trace Loader](https://github.com/EmilTholin/image-trace-loader): Loads images and exports traced outlines as image/svg+xml URL-encoded data.
 
+- [PixelArtHive](https://pixelarthive.com/): Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
+
 ### Audio
 - [Tone.js](https://tonejs.github.io/): is a framework for creating interactive music in the browser
 
